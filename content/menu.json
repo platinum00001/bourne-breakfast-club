@@ -1,0 +1,164 @@
+{
+  "note": "Menu items change. Prices are not listed here. See in store or on our DoorDash menu.",
+  "sections": [
+    {
+      "id": "specialties",
+      "title": "House Specialties",
+      "blurb": "The dishes people drive to Shore Road for.",
+      "items": [
+        {
+          "name": "Meatloaf & Eggs",
+          "desc": "A diner favorite: meatloaf with eggs your way.",
+          "tags": [
+            "popular"
+          ]
+        },
+        {
+          "name": "Homemade Portuguese Hash",
+          "desc": "Loaded with linguica, made from scratch and topped with eggs.",
+          "tags": [
+            "popular"
+          ],
+          "image": "img/portuguese-hash.webp"
+        },
+        {
+          "name": "Homemade Corned Beef Hash",
+          "desc": "House-made corned beef hash, crisp on the griddle.",
+          "tags": [
+            "popular"
+          ]
+        },
+        {
+          "name": "Biscuits N' Gravy",
+          "desc": "Warm biscuits under country gravy, with or without eggs."
+        },
+        {
+          "name": "Breakfast Burrito",
+          "desc": "A hearty wrapped breakfast to go or to stay."
+        }
+      ]
+    },
+    {
+      "id": "benedicts",
+      "title": "Benedicts",
+      "blurb": "All served with home fries.",
+      "items": [
+        {
+          "name": "Classic Benedict",
+          "desc": "Traditional eggs Benedict.",
+          "tags": [
+            "popular"
+          ]
+        },
+        {
+          "name": "Florentine Benedict",
+          "desc": "Spinach and poached eggs on an English muffin."
+        },
+        {
+          "name": "Bacon Benedict",
+          "desc": "Benedict with crispy bacon."
+        },
+        {
+          "name": "Irish Benedict",
+          "desc": "Our Irish-style take on the classic."
+        },
+        {
+          "name": "Portuguese Benedict",
+          "desc": "Our Portuguese-style take on the classic."
+        }
+      ]
+    },
+    {
+      "id": "omelets-eggs",
+      "title": "Omelets & Eggs",
+      "blurb": "Made to order.",
+      "items": [
+        {
+          "name": "Three-Egg Omelets",
+          "desc": "Made with three eggs and cheese. Served with home fries and toast. Ask for your favorite fillings.",
+          "tags": [
+            "popular"
+          ]
+        },
+        {
+          "name": "Egg Combos",
+          "desc": "Eggs your way with home fries and toast. Swap in tots or hash browns if you like."
+        }
+      ]
+    },
+    {
+      "id": "sweet",
+      "title": "Griddle & Sweet",
+      "blurb": "Add blueberries, strawberries, bananas, nuts or chocolate chips.",
+      "items": [
+        {
+          "name": "Brioche French Toast",
+          "desc": "Thick-cut brioche, golden on the griddle.",
+          "tags": [
+            "popular"
+          ]
+        },
+        {
+          "name": "Homemade Crepes",
+          "desc": "Made in house. Ask about the blueberry crepe."
+        },
+        {
+          "name": "Pancakes",
+          "desc": "Fluffy griddle pancakes."
+        },
+        {
+          "name": "Chicken N' Waffles",
+          "desc": "Crispy chicken on a warm waffle."
+        }
+      ]
+    },
+    {
+      "id": "sandwiches",
+      "title": "Sandwiches & Lunch",
+      "blurb": "Breakfast sandwiches come on an English muffin with home fries.",
+      "items": [
+        {
+          "name": "Croissant Sandwiches",
+          "desc": "Breakfast and lunch fillings on a buttery croissant."
+        },
+        {
+          "name": "Tuna BLT",
+          "desc": "Tuna salad with bacon, lettuce and tomato."
+        },
+        {
+          "name": "Grilled Cheese",
+          "desc": "Golden, melty and simple."
+        },
+        {
+          "name": "Breakfast Sandwiches",
+          "desc": "Served on an English muffin with home fries."
+        },
+        {
+          "name": "Lil Belly Breakfast",
+          "desc": "A kid-size breakfast with a small milk or juice."
+        }
+      ]
+    },
+    {
+      "id": "gluten-free",
+      "title": "Gluten-Free",
+      "blurb": "Tell your server about any allergy or dietary need.",
+      "items": [
+        {
+          "name": "Gluten-Free Pancakes or French Toast",
+          "desc": "A gluten-free griddle option.",
+          "tags": [
+            "gf"
+          ]
+        },
+        {
+          "name": "More gluten-free options",
+          "desc": "We offer more gluten-free choices. Ask us what we can do for you.",
+          "tags": [
+            "gf"
+          ]
+        }
+      ]
+    }
+  ]
+}

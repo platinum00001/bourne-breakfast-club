@@ -1,0 +1,8 @@
+{
+  "heading": "Daily Specials",
+  "intro": "We run daily breakfast specials, and lunch specials during the week. The newest specials are posted on our Facebook page each morning.",
+  "items": [
+    { "title": "Daily breakfast specials", "text": "Something different every day. Ask your server or check Facebook." },
+    { "title": "Weekday lunch specials", "text": "Lunch features during the week while the kitchen is open." }
+  ]
+}

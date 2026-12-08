@@ -1,0 +1,13 @@
+{
+  "timezone": "America/New_York",
+  "note": "Typical hours. Closed Tuesdays. Hours vary by season and holiday, so please call to confirm.",
+  "days": [
+    { "day": "Monday",    "open": "07:00", "close": "13:00", "closed": false },
+    { "day": "Tuesday",   "open": "",      "close": "",      "closed": true  },
+    { "day": "Wednesday", "open": "07:00", "close": "13:00", "closed": false },
+    { "day": "Thursday",  "open": "07:00", "close": "13:00", "closed": false },
+    { "day": "Friday",    "open": "07:00", "close": "13:00", "closed": false },
+    { "day": "Saturday",  "open": "07:00", "close": "13:00", "closed": false },
+    { "day": "Sunday",    "open": "07:00", "close": "13:00", "closed": false }
+  ]
+}

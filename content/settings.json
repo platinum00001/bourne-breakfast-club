@@ -1,0 +1,27 @@
+{
+  "name": "Bourne Breakfast Club",
+  "tagline": "A family-run diner serving breakfast and lunch in Bourne, Mass.",
+  "street": "254 Shore Rd",
+  "city": "Bourne",
+  "state": "MA",
+  "zip": "02532",
+  "phone": "(508) 274-3601",
+  "tel": "+15082743601",
+  "email": "",
+  "facebookUrl": "https://www.facebook.com/311366432063450",
+  "doordashUrl": "https://www.doordash.com/store/bourne-breakfast-club-bourne-29608799/",
+  "squareOnlineUrl": "",
+  "siteUrl": "https://bourne-breakfast-club.vercel.app",
+  "owner": "Dawn Pettey",
+  "since": 2024,
+  "seats": 70,
+  "lat": 41.73174,
+  "lng": -70.613732,
+  "hoursNote": "Hours can change with the season and for holidays. Please call (508) 274-3601 or check our Facebook page to confirm before you come.",
+  "rewards": {
+    "stampCard": "Join the Breakfast Club: get a stamp card, collect a stamp for every meal, and your 11th meal is free.",
+    "discount": "10% off every day for veterans, fire, police and EMT."
+  },
+  "priceNote": "Prices change, so we don't list them here. See in store, or on our DoorDash menu.",
+  "llmEndpoint": ""
+}

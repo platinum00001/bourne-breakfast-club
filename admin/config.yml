@@ -1,0 +1,109 @@
+# Sveltia CMS configuration. Edits are committed to GitHub; Vercel redeploys automatically.
+backend:
+  name: github
+  repo: platinum00001/bourne-breakfast-club
+  branch: main
+  # Sveltia lets editors sign in with a GitHub personal access token (no server needed).
+  # For an OAuth "Sign in with GitHub" button, add:  base_url: https://YOUR-OAUTH-PROXY   (see SETUP.md)
+
+publish_mode: simple
+media_folder: img
+public_folder: /img
+site_url: https://bourne-breakfast-club.vercel.app
+display_url: https://bourne-breakfast-club.vercel.app
+logo_url: https://bourne-breakfast-club.vercel.app/img/logo.png
+locale: en
+
+collections:
+  - name: site
+    label: "Site content"
+    files:
+      - name: menu
+        label: "Menu"
+        file: content/menu.json
+        format: json
+        fields:
+          - { name: note, label: "Note shown above the menu", widget: string }
+          - name: sections
+            label: "Menu sections"
+            widget: list
+            label_singular: "section"
+            summary: "{{fields.title}}"
+            fields:
+              - { name: id, label: "ID (lowercase, no spaces, used in links)", widget: string, hint: "e.g. benedicts" }
+              - { name: title, label: "Section title", widget: string }
+              - { name: blurb, label: "Short line under the title", widget: string, required: false }
+              - name: items
+                label: "Items"
+                widget: list
+                label_singular: "item"
+                summary: "{{fields.name}}"
+                fields:
+                  - { name: name, label: "Name", widget: string }
+                  - { name: desc, label: "Description (do not put prices here)", widget: text, required: false }
+                  - { name: tags, label: "Tags", widget: select, multiple: true, required: false, options: [popular, gf] }
+                  - { name: image, label: "Photo (optional)", widget: image, required: false, choose_url: false }
+      - name: specials
+        label: "Daily specials"
+        file: content/specials.json
+        format: json
+        fields:
+          - { name: heading, label: "Heading", widget: string }
+          - { name: intro, label: "Intro text", widget: text }
+          - name: items
+            label: "Specials"
+            widget: list
+            label_singular: "special"
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: "Title", widget: string }
+              - { name: text, label: "Details", widget: text }
+      - name: hours
+        label: "Hours"
+        file: content/hours.json
+        format: json
+        fields:
+          - { name: timezone, label: "Time zone (leave as is)", widget: string, default: "America/New_York" }
+          - { name: note, label: "Hours note", widget: text }
+          - name: days
+            label: "Days"
+            widget: list
+            collapsed: true
+            summary: "{{fields.day}}"
+            fields:
+              - { name: day, label: "Day", widget: string }
+              - { name: closed, label: "Closed all day?", widget: boolean, default: false }
+              - { name: open, label: "Opens (24-hour, e.g. 07:00)", widget: string, required: false }
+              - { name: close, label: "Closes (24-hour, e.g. 13:00)", widget: string, required: false }
+      - name: settings
+        label: "Contact, links & ordering"
+        file: content/settings.json
+        format: json
+        fields:
+          - { name: name, label: "Business name", widget: string }
+          - { name: tagline, label: "Tagline", widget: string }
+          - { name: street, label: "Street", widget: string }
+          - { name: city, label: "City", widget: string }
+          - { name: state, label: "State", widget: string }
+          - { name: zip, label: "ZIP", widget: string }
+          - { name: phone, label: "Phone (as shown)", widget: string }
+          - { name: tel, label: "Phone for tap-to-call (+15082743601)", widget: string }
+          - { name: email, label: "Public email (leave blank to hide)", widget: string, required: false }
+          - { name: facebookUrl, label: "Facebook page URL", widget: string }
+          - { name: doordashUrl, label: "DoorDash store URL", widget: string }
+          - { name: squareOnlineUrl, label: "Square Online ordering link (blank = 'coming soon' buttons)", widget: string, required: false }
+          - { name: siteUrl, label: "Site URL", widget: string }
+          - { name: owner, label: "Owner", widget: string }
+          - { name: since, label: "Open since (year)", widget: number, value_type: int }
+          - { name: seats, label: "Seats", widget: number, value_type: int }
+          - { name: lat, label: "Latitude", widget: number, value_type: float }
+          - { name: lng, label: "Longitude", widget: number, value_type: float }
+          - { name: hoursNote, label: "Hours disclaimer", widget: text }
+          - name: rewards
+            label: "Rewards"
+            widget: object
+            fields:
+              - { name: stampCard, label: "Stamp card text", widget: text }
+              - { name: discount, label: "Discount text", widget: text }
+          - { name: priceNote, label: "Price note", widget: text }
+          - { name: llmEndpoint, label: "Optional AI helper endpoint (leave blank unless set up, see SETUP.md)", widget: string, required: false }
