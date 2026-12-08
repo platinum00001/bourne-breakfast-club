@@ -99,7 +99,7 @@ Cloudflare Email Routing or ImprovMX can forward `hello@bournebreakfastclub.com`
 
 ## 4. Sveltia CMS login (`/admin`)
 
-The editor lives at **https://bourne-breakfast-club.vercel.app/admin/**. It edits the JSON files and commits to GitHub; Vercel redeploys automatically in about a minute. Config: `admin/config.yml`.
+The editor lives at **https://bourne-breakfast-club.vercel.app/admin/**. It edits the JSON files and commits to GitHub. **Important:** the Vercel project is currently deployed from the command line and is *not yet connected to GitHub*, so a CMS save does not go live until you finish step 0 below (one-time). Config: `admin/config.yml`.
 
 Sveltia needs a way to prove who may write to the GitHub repo. Two options:
 
@@ -115,6 +115,13 @@ Sveltia needs a way to prove who may write to the GitHub repo. Two options:
 Editors still need write access to the repo.
 
 **Editing tips:** pick *Menu*, *Daily specials*, *Hours* or *Contact, links & ordering*; edit; press **Save**. Do not put prices in descriptions unless the owner wants them. Images go in `img/` (use WebP or JPG under ~150 KB).
+
+### Step 0 (one-time): make GitHub saves deploy automatically
+Vercel could not link the repo itself because the Vercel account has no GitHub *Login Connection* yet. Fix (about 2 minutes, owner of the Vercel account):
+1. Vercel → **Account Settings → Authentication → Login Connections → Connect GitHub** (sign in as `platinum00001`).
+2. Vercel → project **bourne-breakfast-club → Settings → Git → Connect Git Repository → `platinum00001/bourne-breakfast-club`** (branch `main`).
+From then on every push to `main` (including CMS saves) deploys in about a minute.
+Until then, an admin can publish with `npx vercel deploy --prod --scope platinumlimollc-8104` from a checkout of the repo.
 
 ---
 

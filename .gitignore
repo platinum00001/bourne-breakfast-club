@@ -4,3 +4,4 @@ node_modules/
 *.log
 screenshot*.png
 .DS_Store
+.vercel
